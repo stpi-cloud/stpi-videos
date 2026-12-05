@@ -1,5 +1,36 @@
 # STPi Social Video Asset Repository (`stpi-cloud/stpi-videos`)
 
+## 2026-12-05 — re-rendered, and the old rotation is superseded
+
+The 30 shorts + 1 long film in `shorts/` and `long/` were encoded when the copy said **76 board
+families / 76 endpoints**. The copy moved to **80 board families, 121 endpoints, 21 markets** on
+2026-11-24 and those frames were never re-encoded, because the thing that made them was gone.
+
+The renderer now exists and is checked in (`video-pipelines/`, one copy per venture, with
+`tools/check-facts.py` refusing any script whose numbers are not in that venture's facts). Eight
+fresh promos were rendered from those checked-in scripts on 2026-12-05 and are here:
+
+| File | Venture | Length | Size | On screen |
+| :--- | :--- | :--- | :--- | :--- |
+| `renders-2026-12-05/stpi-promo-01.mp4` | STPi | 14s | 1.43 MB | 80 verified board families · 121 endpoints · 21 African markets |
+| `renders-2026-12-05/bidfold-promo-01.mp4` | Bidfold | 14s | 1.33 MB | tender desk, not tender search |
+| `renders-2026-12-05/coldread-promo-01.mp4` | Coldread | 14s | 1.35 MB | mechanism audit |
+| `renders-2026-12-05/kiln-promo-01.mp4` | KiLN | 14s | 1.41 MB | one system of record for a hub |
+| `renders-2026-12-05/openpractice-promo-01.mp4` | Open Practice | 14s | 1.19 MB | practical AI learning |
+| `renders-2026-12-05/proofhand-promo-01.mp4` | Proofhand | 14s | 1.39 MB | checks visitors never see |
+| `renders-2026-12-05/tapstall-promo-01.mp4` | Tapstall | 14s | 1.21 MB | a shop link for the markets the big platforms skip |
+| `renders-2026-12-05/tightbucket-promo-01.mp4` | TightBucket | 14s | 1.47 MB | free website leak audit |
+
+**Do not post anything from `shorts/` or `long/`.** Those files are kept only so the record of
+what was published is not lost. Deleting them is an owner decision, not a maintenance task.
+
+The lane that posted them was Buffer Account C, which no longer posts video (D-68). Native upload
+lanes are `ops/youtube.py` and `ops/yt_studio.py` in `stpi-cloud/stpi`.
+
+---
+
+# Original README below (numbers now stale)
+
 Dedicated public video repository powering **Buffer Account C** (`YouTube`, `TikTok`, `Google Business Profile`) across the STPi Company Account and all Seller Accounts (`Seller A`, `Seller B`, ...).
 
 ## Full 30-Day Monthly Video Rotation (30 Short Promos + 1 Long Flagship = 31 Videos)
